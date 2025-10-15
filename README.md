@@ -6,9 +6,13 @@ The system works only if messages are propertly encoded on the micro controller 
 
 ```c
 void loop() {
-  dist = map(hcsr04.distanceInMillimeters(), min_range, max_range, 0, 127); // most important thing is to convert the sensor readings into 0-127 range!!!
-  Serial.print("d:"); // this is where the serial message gets an identifier. before the ":" you can place any name
-  Serial.println(dist); // very important it needs to be Serial.println() as it adds a "\n" character at the end of the line and this used to convert it to midi later
+   // most important thing is to convert the sensor readings into 0-127 range!!!
+  dist = map(hcsr04.distanceInMillimeters(), min_range, max_range, 0, 127);
+  // this is where the serial message gets an identifier. before the ":" you can place any name
+  Serial.print("d:");
+  // very important it needs to be Serial.println() as it adds a "\n" character
+  // at the end of the line and this used to convert it to midi later
+  Serial.println(dist); 
   delay(7);
 }
 ```

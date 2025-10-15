@@ -1,4 +1,6 @@
 # Serial to MIDI cc converter
+## THIS IS A SUPER EARLY STAGE OF DEVELOPMENT
+## NOT USABLE AT THE MOMENT IT REQUIRES SOME CODE CLEANUP
 
 Tiny web based system to take sensor data from serial connection over USB and convert it to MIDI cc messagges to control various parameters of synths.
 

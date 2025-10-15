@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>osc-convert</title>
+  <script src="osc-browser.min.js"></script>
+  <script src="MidiRelay.js" defer></script>
+  <script src="MidiConnector.js" defer></script>
+  <script src="index.js" defer></script>
+  <link rel="stylesheet" href="style.css">
+
+  <style>
+    
+  </style>
+
+</head>
+
+<body>
+
+
+  <section class="container" id="midi">
+    <div class="centered">
+      <!-- MIDI STUFF -->
+      <div class="container-midi">
+        <div class="midi-status">
+          <div>>>> MIDI</div>
+          <div class="status disconnected" id="status">
+            <!-- MIDI access not yet requested -->
+          </div>
+          <!-- <select id="inputSelect">
+            <option value="Select MIDI">Select MIDI Output</option>
+          </select> -->
+          <button id="requestButton"> >>> Summon MIDI &#x266a; &#x266b;</button>
+        </div>
+        <div class="midi-status">
+          <div>Connected MIDI Devices</div>
+          <div id="midiInfo" class="midi-status" style="display: none;"></div>
+          <ul id="devicesList"></ul>
+        </div>
+        <select id="outputSelect">
+          <option value="Select MIDI">Select MIDI Output</option>
+        </select>
+
+        <!-- <div id="midiControls">
+          <h3>MIDI Output Controls</h3>
+          <div>
+            <label>Note: <input type="number" id="noteInput" value="60" min="0" max="127"></label>
+            <label>Velocity: <input type="number" id="velocityInput" value="64" min="0" max="127"></label>
+            <label>Channel: <input type="number" id="channelInput" value="1" min="1" max="16"></label>
+            <button id="sendMidiButton" disabled>Send Note</button>
+          </div>
+          <div style="margin-top: 10px;">
+            <button id="ccExample1">Send CC#1 (Modulation)</button>
+            <button id="ccExample2">Send CC#7 (Volume)</button>
+            <button id="programExample">Send Program Change #1</button>
+          </div>
+        </div> -->
+      </div>
+    </div>
+  </section>
+
+  <section class="serial">
+    <h1>Serial Port Reader</h1>
+    <button id="connect-btn">Connect to Serial</button>
+    <button id="disconnect-btn">Disconnect</button>
+    <button id="send-btn">Send Data</button>
+
+    <div>
+      <h3>Received Data:</h3>
+      <div id="serial-output" style="border: 1px solid #ccc; height: 300px; overflow-y: scroll;"></div>
+    </div>
+
+  </section>
+
+  <section class="midi-connectors">
+    
+  </section>
+</body>
+
+</html>
+
+<!-- 
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Serial Reader</title>
+</head>
+<body>
+    
+
+    <script src="serial-reader.js"></script>
+</body>
+</html> -->
